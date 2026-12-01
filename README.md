@@ -13,7 +13,8 @@ I'm Alexandra — a final-year Software Engineering student at Petrozavodsk Stat
 
 <p>
   <img alt="C++" src="https://img.shields.io/badge/C++-090909?style=for-the-badge&logo=c%2b%2b&logoColor=6296CC">
-  <img alt="C#" src="https://img.shields.io/badge/C%23-090909?style=for-the-badge&logo=csharp&logoColor=99CC00">
+  <!-- <img alt="C#" src="https://img.shields.io/badge/C%23-090909?style=for-the-badge&logo=csharp&logoColor=99CC00"> -->
+  <img alt="C#" src="https://img.shields.io/badge/C%23-090909?style=for-the-badge&logo=sharp&logoColor=99CC00">
   <img alt="C" src="https://img.shields.io/badge/C-090909?style=for-the-badge&logo=c&logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-090909?style=for-the-badge&logo=python&logoColor=3776AB">
   <img alt="CSS" src="https://img.shields.io/badge/CSS-090909?style=for-the-badge&logo=css3&logoColor=1572B6">
