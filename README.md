@@ -42,8 +42,6 @@ I'm Alexandra — a final-year Software Engineering student at Petrozavodsk Stat
   <img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-090909?style=for-the-badge&logo=androidstudio&logoColor=3DDC84">
 </p>
 
-## Most Used Languages
-
 <img alt="Most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Flatwhite21&layout=compact&theme=bear&hide_border=true">
 
 ## Connect with me
